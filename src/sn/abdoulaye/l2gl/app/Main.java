@@ -1,6 +1,6 @@
 package sn.abdoulaye.l2gl.app;
 
-import sn.abdoulaye.l2gl.app.model.*;
+import sn.abdoulaye.l2gl.model.*;
 
 public class Main {
 

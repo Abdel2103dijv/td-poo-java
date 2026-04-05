@@ -1,4 +1,4 @@
-package sn.abdoulaye.l2gl.app.model;
+package sn.abdoulaye.l2gl.model;
 
 @SuppressWarnings("unchecked")
 public class Registre<T extends Identifiable> {
